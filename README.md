@@ -58,6 +58,7 @@ Example Output:
 open-meteo-weather-app/
 │── main.py
 └── README.md
+└── requirements.txt
 ```
 
 ## API Used
